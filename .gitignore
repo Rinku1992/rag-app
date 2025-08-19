@@ -2,8 +2,8 @@
 __pycache__/
 *.pyc
 .venv/
-.env
-.env.*
+env/
+venv/
 # Streamlit
 .streamlit/
 # App data
